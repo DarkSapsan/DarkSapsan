@@ -1,0 +1,210 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0e18"/>
+      <stop offset="48%" stop-color="#131126"/>
+      <stop offset="100%" stop-color="#1a1230"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0b0e18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="82%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0b0e18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="titleText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="68%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="cityFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1f4d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#120e22" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cityNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1433"/>
+      <stop offset="100%" stop-color="#0a0c14"/>
+    </linearGradient>
+    <linearGradient id="falconGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="238" rx="16"/>
+    </clipPath>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .twinkle1 { animation: twinkle 3.6s ease-in-out infinite; }
+    .twinkle2 { animation: twinkle 4.8s ease-in-out infinite 1.2s; }
+    .twinkle3 { animation: twinkle 3.1s ease-in-out infinite 0.6s; }
+    .pulseLine { animation: pulse 4s ease-in-out infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.85; } }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Background -->
+    <rect width="900" height="240" fill="url(#bgGrad)"/>
+    <rect width="900" height="240" fill="url(#purpleGlow)"/>
+    <rect width="900" height="240" fill="url(#cyanGlow)"/>
+
+    <!-- Subtle cyber grid -->
+    <g stroke="#a855f7" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="40" x2="900" y2="40"/>
+      <line x1="0" y1="80" x2="900" y2="80"/>
+      <line x1="0" y1="120" x2="900" y2="120"/>
+      <line x1="0" y1="160" x2="900" y2="160"/>
+      <line x1="90" y1="0" x2="90" y2="240"/>
+      <line x1="180" y1="0" x2="180" y2="240"/>
+      <line x1="270" y1="0" x2="270" y2="240"/>
+      <line x1="360" y1="0" x2="360" y2="240"/>
+      <line x1="450" y1="0" x2="450" y2="240"/>
+      <line x1="540" y1="0" x2="540" y2="240"/>
+      <line x1="630" y1="0" x2="630" y2="240"/>
+      <line x1="720" y1="0" x2="720" y2="240"/>
+      <line x1="810" y1="0" x2="810" y2="240"/>
+    </g>
+
+    <!-- Stars -->
+    <circle cx="56" cy="34" r="1.4" fill="#e9d5ff" class="twinkle1"/>
+    <circle cx="132" cy="52" r="1.1" fill="#38bdf8" class="twinkle2"/>
+    <circle cx="195" cy="24" r="1.5" fill="#c084fc" class="twinkle3"/>
+    <circle cx="272" cy="46" r="1.0" fill="#f8fafc" class="twinkle1"/>
+    <circle cx="350" cy="22" r="1.2" fill="#38bdf8" class="twinkle2"/>
+    <circle cx="595" cy="28" r="1.3" fill="#c084fc" class="twinkle3"/>
+    <circle cx="668" cy="44" r="1.1" fill="#e9d5ff" class="twinkle1"/>
+    <circle cx="718" cy="26" r="1.5" fill="#38bdf8" class="twinkle2"/>
+    <circle cx="848" cy="48" r="1.4" fill="#f8fafc" class="twinkle3"/>
+    <circle cx="88" cy="96" r="1.0" fill="#a855f7" class="twinkle2"/>
+    <circle cx="826" cy="108" r="1.2" fill="#38bdf8" class="twinkle1"/>
+
+    <!-- Glowing crescent moon (right side) -->
+    <circle cx="785" cy="56" r="30" fill="#38bdf8" fill-opacity="0.08"/>
+    <path d="M792 34 C775 36 765 51 770 67 C775 81 792 87 805 79 C791 81 781 71 781 57 C781 46 785 38 792 34 Z" fill="#e9d5ff" fill-opacity="0.92" filter="url(#softGlow)"/>
+
+    <!-- Geometric Peregrine Falcon (Sapsan) silhouette gliding across upper left/right -->
+    <g transform="translate(68, 36) scale(0.95)" opacity="0.88" filter="url(#softGlow)">
+      <path d="M58 24 L20 6 L34 26 L4 34 L36 37 L28 52 L50 40 L68 44 L61 33 L88 18 Z" fill="url(#falconGrad)" fill-opacity="0.22" stroke="url(#falconGrad)" stroke-width="1.35" stroke-linejoin="round"/>
+      <circle cx="62" cy="31" r="1.5" fill="#38bdf8"/>
+    </g>
+
+    <!-- Decorative cyber nodes / circuit traces -->
+    <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" class="pulseLine">
+      <path d="M24 128 H82 L98 112 H126"/>
+      <circle cx="126" cy="112" r="2.2" fill="#38bdf8"/>
+      <path d="M876 128 H816 L800 112 H770"/>
+      <circle cx="770" cy="112" r="2.2" fill="#a855f7"/>
+    </g>
+
+    <!-- Far skyline layer -->
+    <path d="M0 240 V192 H28 V176 H58 V190 H94 V166 H124 V188 H164 V178 H196 V198 H242 V186 H276 V202 H624 V188 H658 V196 H702 V170 H736 V186 H776 V160 H814 V182 H852 V172 H882 V190 H900 V240 Z" fill="url(#cityFar)"/>
+
+    <!-- Near skyline layer -->
+    <path d="M0 240 V206 H22 V190 H50 V210 H78 V182 H112 V204 H146 V196 H178 V214 H222 V206 H252 V218 H648 V208 H684 V196 H720 V212 H754 V184 H790 V202 H826 V188 H862 V208 H900 V240 Z" fill="url(#cityNear)"/>
+
+    <!-- Glowing city windows -->
+    <g fill="#c084fc" fill-opacity="0.55">
+      <rect x="30" y="198" width="4" height="4" rx="0.5"/>
+      <rect x="38" y="198" width="4" height="4" rx="0.5"/>
+      <rect x="86" y="190" width="4" height="4" rx="0.5"/>
+      <rect x="94" y="190" width="4" height="4" rx="0.5"/>
+      <rect x="86" y="198" width="4" height="4" rx="0.5"/>
+      <rect x="154" y="204" width="4" height="4" rx="0.5"/>
+      <rect x="762" y="192" width="4" height="4" rx="0.5"/>
+      <rect x="770" y="192" width="4" height="4" rx="0.5"/>
+      <rect x="770" y="200" width="4" height="4" rx="0.5"/>
+      <rect x="834" y="196" width="4" height="4" rx="0.5"/>
+      <rect x="842" y="204" width="4" height="4" rx="0.5"/>
+    </g>
+    <g fill="#38bdf8" fill-opacity="0.6">
+      <rect x="94" y="198" width="4" height="4" rx="0.5"/>
+      <rect x="102" y="190" width="4" height="4" rx="0.5"/>
+      <rect x="692" y="204" width="4" height="4" rx="0.5"/>
+      <rect x="700" y="204" width="4" height="4" rx="0.5"/>
+      <rect x="778" y="192" width="4" height="4" rx="0.5"/>
+      <rect x="842" y="196" width="4" height="4" rx="0.5"/>
+    </g>
+
+    <!-- Terminal prompt -->
+    <text x="450" y="46" text-anchor="middle" class="mono" font-size="12.5" fill="#94a3b8" letter-spacing="0.8">
+      <tspan fill="#38bdf8">&gt;</tspan> whoami <tspan fill="#a855f7">--profile</tspan> darksapsan<tspan class="cursor" fill="#38bdf8">_</tspan>
+    </text>
+
+    <!-- Main Name with accent bar -->
+    <rect x="275" y="61" width="4.5" height="32" rx="2.2" fill="url(#titleBar)"/>
+    <text x="458" y="88" text-anchor="middle" class="sans" font-size="36" font-weight="800" letter-spacing="5" fill="url(#titleText)">DARK SAPSAN</text>
+
+    <!-- Role Subtitle -->
+    <text x="450" y="114" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#c4b5fd">
+      PYTHON &amp; ML  ·  DATA ANALYTICS  ·  WEB DEV  ·  SECURITY AUDIT
+    </text>
+
+    <!-- Domain Pills Row -->
+    <g transform="translate(152, 130)">
+      <rect x="0" y="0" width="136" height="27" rx="6" fill="#16142a" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="68" y="17.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e2e8f0">ML &amp; Data</text>
+
+      <rect x="150" y="0" width="140" height="27" rx="6" fill="#16142a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="220" y="17.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e2e8f0">Web Systems</text>
+
+      <rect x="304" y="0" width="144" height="27" rx="6" fill="#16142a" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="376" y="17.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e2e8f0">Security Audit</text>
+
+      <rect x="462" y="0" width="134" height="27" rx="6" fill="#16142a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="529" y="17.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e2e8f0">Automation</text>
+    </g>
+
+    <!-- Mini Tech Chips Row -->
+    <g transform="translate(213, 170)">
+      <rect x="0" y="0" width="60" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.8"/>
+      <text x="30" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#c4b5fd">Python</text>
+
+      <rect x="68" y="0" width="64" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.8"/>
+      <text x="100" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#c4b5fd">PyTorch</text>
+
+      <rect x="140" y="0" width="44" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#0c4a6e" stroke-opacity="0.9"/>
+      <text x="162" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#7dd3fc">SQL</text>
+
+      <rect x="192" y="0" width="82" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#0c4a6e" stroke-opacity="0.9"/>
+      <text x="233" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#7dd3fc">TypeScript</text>
+
+      <rect x="282" y="0" width="54" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.8"/>
+      <text x="309" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#c4b5fd">React</text>
+
+      <rect x="344" y="0" width="60" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.8"/>
+      <text x="374" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#c4b5fd">Docker</text>
+
+      <rect x="412" y="0" width="62" height="22" rx="4" fill="#0d1117" fill-opacity="0.88" stroke="#0c4a6e" stroke-opacity="0.9"/>
+      <text x="443" y="14.5" text-anchor="middle" class="mono" font-size="10" fill="#7dd3fc">AppSec</text>
+    </g>
+
+    <!-- Bottom thin neon accent bar -->
+    <rect x="240" y="226" width="420" height="2.5" rx="1.25" fill="url(#borderGrad)"/>
+  </g>
+
+  <!-- Outer Crisp Frame -->
+  <rect x="1" y="1" width="898" height="238" rx="16" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

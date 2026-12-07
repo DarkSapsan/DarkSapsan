@@ -1,0 +1,23 @@
+<svg width="460" height="100" viewBox="0 0 460 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qBg" x1="0" y1="0" x2="460" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f1322"/>
+      <stop offset="100%" stop-color="#17142b"/>
+    </linearGradient>
+    <linearGradient id="qAccent" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="458.5" height="98.5" rx="10" fill="url(#qBg)" stroke="#2e2850" stroke-width="1.2"/>
+  <rect x="14" y="18" width="3.5" height="64" rx="1.75" fill="url(#qAccent)"/>
+  <text x="30" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-style="italic" font-size="13" fill="#7dd3fc">
+    "Build systems that learn from data, scale smoothly on the web,
+  </text>
+  <text x="30" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-style="italic" font-size="13" fill="#7dd3fc">
+    and hold firm when tested from an attacker's perspective."
+  </text>
+  <text x="438" y="81" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a78bfa">
+    — DarkSapsan // ML · Web · Security
+  </text>
+</svg>
